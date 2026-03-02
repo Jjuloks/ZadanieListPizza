@@ -1,0 +1,11 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "The home for Pizza Lovers";
+    TimeSpan timeInBuisness = DateTime.Now - new DateTime(2000,8,14);
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to Contoso Pizza</h1>
+    <p class="lead">The best pizza in town for @Convert.ToInt32(timeInBuisness.TotalDays) days!</p>
+</div>
